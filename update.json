@@ -1,8 +1,14 @@
 {
-    "version":  "0.89.1",
-    "publishedAt":  "2026-12-28T14:54:31Z",
-    "notes":  "移除测试源码中的本机虚拟地址；新增一次性联机加入码；完善自动更新检查、修复说明和更新器安全替换。同学安装此版本后，后续新版会由 EML 自动提示并更新。",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.89.1/updates/EML-Update-0.89.1.zip",
-    "sha256":  "dfa271feb9987fb4ad9cc35994bd14dce542348b34635f37319ff158b2eea7a2",
+    "version":  "0.90.0",
+    "publishedAt":  "2026-12-28T16:14:18Z",
+    "notes":  "更新检查改为运行期间每 60 秒自动刷新；新增 4 个 jsDelivr 国内网络镜像和自动切换；发布脚本支持自动递增版本号。",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
+    "downloadUrls":  [
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip"
+                     ],
+    "sha256":  "e941d6e22f39fcbb5b438b672bc4013bad9317ef66d812fc17fc9a8e36282397",
     "minimumVersion":  "0.80.0"
 }
