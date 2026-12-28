@@ -1,0 +1,8 @@
+{
+    "version":  "0.89.1",
+    "publishedAt":  "2026-12-28T14:54:31Z",
+    "notes":  "移除测试源码中的本机虚拟地址；新增一次性联机加入码；完善自动更新检查、修复说明和更新器安全替换。同学安装此版本后，后续新版会由 EML 自动提示并更新。",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.89.1/updates/EML-Update-0.89.1.zip",
+    "sha256":  "dfa271feb9987fb4ad9cc35994bd14dce542348b34635f37319ff158b2eea7a2",
+    "minimumVersion":  "0.80.0"
+}
