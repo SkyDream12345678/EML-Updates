@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.0",
-    "publishedAt":  "2026-12-28T16:14:18Z",
-    "notes":  "更新检查改为运行期间每 60 秒自动刷新；新增 4 个 jsDelivr 国内网络镜像和自动切换；发布脚本支持自动递增版本号。",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
+    "version":  "0.90.1",
+    "publishedAt":  "2026-12-28T16:16:33Z",
+    "notes":  "更新检查改为每 60 秒自动刷新；新增 GitHub API 主清单、ETag 缓存和 4 个国内镜像自动切换；发布脚本支持自动递增补丁版本号。",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.1/updates/EML-Update-0.90.1.zip",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.0/updates/EML-Update-0.90.0.zip"
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.1/updates/EML-Update-0.90.1.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.1/updates/EML-Update-0.90.1.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.1/updates/EML-Update-0.90.1.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.1/updates/EML-Update-0.90.1.zip"
                      ],
-    "sha256":  "e941d6e22f39fcbb5b438b672bc4013bad9317ef66d812fc17fc9a8e36282397",
+    "sha256":  "7da2f38f3f531fc7bf970dfbe5b9771925659d052a73e3804f699a63544f6803",
     "minimumVersion":  "0.80.0"
 }
