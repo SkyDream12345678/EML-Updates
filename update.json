@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.33",
-    "publishedAt":  "2026-12-29T16:04:44Z",
-    "notes":  "系统图标、窗口图标与快捷方式图标全部改用提供的高清透明原图；窗口与弹窗改用 Windows 原生 DWM 圆角并优化最大化动画；修复更新失败，支持跨镜像断点续传、慢线路快速切换及 GitHub Raw 直连后备。",
-    "downloadUrl":  "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
+    "version":  "0.90.34",
+    "publishedAt":  "2026-12-29T16:27:38Z",
+    "notes":  "更新器改为 4 路分段并发与断点续传，增加可用线路优先级、文件大小校验和失败自动重试；系统图标与窗口图标改用高清透明原图；包含 Windows 原生圆角与平滑最大化改进。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
     "downloadUrls":  [
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.33/updates/EML-Update-0.90.33.zip",
-                         "https://github.com/SkyDream12345678/EML-Updates/raw/refs/tags/v0.90.33/updates/EML-Update-0.90.33.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.34/updates/EML-Update-0.90.34.zip"
                      ],
-    "sha256":  "82cfd61a6ab4f0ef02711426ee1f60441506f9184f4c1ba11f6ed67700c279ad",
+    "sha256":  "a0511eb73ecc439962cc2d739738ba3ddb9c65bc26c4c0b5d85d500de823dafa",
+    "size":  24698624,
     "minimumVersion":  "0.80.0"
 }
