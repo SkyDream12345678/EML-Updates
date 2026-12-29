@@ -1,14 +1,16 @@
 {
-    "version":  "0.90.32",
-    "publishedAt":  "2026-12-29T15:46:23Z",
-    "notes":  "侧栏品牌图标使用高分辨率透明原图，去除白底与水印；图标放大上移，品牌文字完整双行显示；更新订阅补充 GitHub Raw 后备线路，避免镜像延迟。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
+    "version":  "0.90.33",
+    "publishedAt":  "2026-12-29T16:04:44Z",
+    "notes":  "系统图标、窗口图标与快捷方式图标全部改用提供的高清透明原图；窗口与弹窗改用 Windows 原生 DWM 圆角并优化最大化动画；修复更新失败，支持跨镜像断点续传、慢线路快速切换及 GitHub Raw 直连后备。",
+    "downloadUrl":  "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip"
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.33/updates/EML-Update-0.90.33.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.33/updates/EML-Update-0.90.33.zip",
+                         "https://github.com/SkyDream12345678/EML-Updates/raw/refs/tags/v0.90.33/updates/EML-Update-0.90.33.zip"
                      ],
-    "sha256":  "978bbdf3ffa429ca73399e2a7e0f6578e20966636a13d48e92ce194a647b9408",
+    "sha256":  "82cfd61a6ab4f0ef02711426ee1f60441506f9184f4c1ba11f6ed67700c279ad",
     "minimumVersion":  "0.80.0"
 }
