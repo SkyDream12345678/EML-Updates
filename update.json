@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.14",
-    "publishedAt":  "2026-12-29T13:23:41Z",
-    "notes":  "房主再次进入自己的服务器不再要求加入码；房主房间内新增生成并复制新邀请按钮；启动器所有普通文字标签支持拖选、双击全选、Ctrl+C 和右键复制，HTML 标签支持复制纯文字。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.14/updates/EML-Update-0.90.14.zip",
+    "version":  "0.90.15",
+    "publishedAt":  "2026-12-29T13:43:17Z",
+    "notes":  "修复加入码错误被误报为超时的问题：加入码无效、已使用或过期时立即提示；拒绝明显不完整的短加入码，避免等待 30 秒。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.14/updates/EML-Update-0.90.14.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.14/updates/EML-Update-0.90.14.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.14/updates/EML-Update-0.90.14.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.14/updates/EML-Update-0.90.14.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip"
                      ],
-    "sha256":  "a704225d769a8764ea944b820a232006faee8eb79397971bc55c3c49c7c1b7d4",
+    "sha256":  "f1c0a3e0dcaa79e7ab682d5ef89ecbae09ae82b2371069e36c49a76ccaf98a26",
     "minimumVersion":  "0.80.0"
 }
