@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.7",
-    "publishedAt":  "2026-12-29T12:30:08Z",
-    "notes":  "更新窗口改为启动器内部页面；版本下载与模组中心改为 PCL 风格双栏界面；开始游戏页显示当前选中版本并优化管理按钮；版本下载新增国内镜像优先、16 并发、断点续传、连接复用、镜像重试及完整哈希校验；移除侧边栏无用状态卡片。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.7/updates/EML-Update-0.90.7.zip",
+    "version":  "0.90.8",
+    "publishedAt":  "2026-12-29T12:40:07Z",
+    "notes":  "修正联机引导：创建服务器自动进入房主建网，加入服务器直接进入加入码输入，不再默认高亮错误选项；房主创建完成后若无在线朋友会自动提示生成一次性加入码；联机授权等待加入全局任务保护。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.8/updates/EML-Update-0.90.8.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.7/updates/EML-Update-0.90.7.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.7/updates/EML-Update-0.90.7.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.7/updates/EML-Update-0.90.7.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.7/updates/EML-Update-0.90.7.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.8/updates/EML-Update-0.90.8.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.8/updates/EML-Update-0.90.8.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.8/updates/EML-Update-0.90.8.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.8/updates/EML-Update-0.90.8.zip"
                      ],
-    "sha256":  "9d316c2b345c2eceae1d0ed7cbe2645a7e02a17690773e79c298baa7a18887f1",
+    "sha256":  "3098278aff85888d2e1907913cc51281da58f2738e3e4c0c5c808dde909791df",
     "minimumVersion":  "0.80.0"
 }
