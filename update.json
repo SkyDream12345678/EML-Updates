@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.3",
-    "publishedAt":  "2026-12-29T11:48:40Z",
-    "notes":  "新增全局后台任务条和防重复锁；下载、安装、同步、创建/加入/恢复/删除服务器在切换页面后仍会继续；创建服务器固定开始时参数；存档恢复与检查点保存改为后台执行，避免界面卡顿和误操作。",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.3/updates/EML-Update-0.90.3.zip",
+    "version":  "0.90.4",
+    "publishedAt":  "2026-12-29T11:52:01Z",
+    "notes":  "完善等待期间防误操作：网络授权、加入码、创建、加入、恢复、删除、同步和安装任务均有全局锁与持续进度；切换页面不会取消任务；创建服务器期间修改界面输入不会改变已开始的任务；同一操作重复点击会被拦截。",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.4/updates/EML-Update-0.90.4.zip",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.3/updates/EML-Update-0.90.3.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.3/updates/EML-Update-0.90.3.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.3/updates/EML-Update-0.90.3.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.3/updates/EML-Update-0.90.3.zip"
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.4/updates/EML-Update-0.90.4.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.4/updates/EML-Update-0.90.4.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.4/updates/EML-Update-0.90.4.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.4/updates/EML-Update-0.90.4.zip"
                      ],
-    "sha256":  "72884269343f2a16c1927964d7200d987923699fe2e58bcd0dace9690cb435a1",
+    "sha256":  "9f63073061d01ca83371876323c8fd198d7dd31f16ce17f2b71f1970aa1e15a0",
     "minimumVersion":  "0.80.0"
 }
