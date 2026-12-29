@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.17",
-    "publishedAt":  "2026-12-29T13:49:42Z",
-    "notes":  "邀请按钮不再自动跳转浏览器：先显示 EML 内部说明窗口，用户明确点击打开浏览器按钮后才进入 Tailscale 授权页面，避免新手误解。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
+    "version":  "0.90.18",
+    "publishedAt":  "2026-12-29T14:02:04Z",
+    "notes":  "邀请内容现在一次包含服务器名称、房间ID、服务器口令和全新加入码；朋友粘贴整段邀请后 EML 自动填写房间与口令。继续阻止复用旧加入码，并明确提示必须生成新码。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip"
                      ],
-    "sha256":  "c1bd3f925fbf9233a8c2727abba1aa40bd1d5a6da99137d09758f85cf0793fae",
+    "sha256":  "e4025ffd85e52c861d2a49613c7eb5b184fef043823a4e04a4f9987814f4b4ea",
     "minimumVersion":  "0.80.0"
 }
