@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.34",
-    "publishedAt":  "2026-12-29T16:27:38Z",
-    "notes":  "更新器改为 4 路分段并发与断点续传，增加可用线路优先级、文件大小校验和失败自动重试；系统图标与窗口图标改用高清透明原图；包含 Windows 原生圆角与平滑最大化改进。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
+    "version":  "0.90.35",
+    "publishedAt":  "2026-12-29T16:31:09Z",
+    "notes":  "更新器改为 4 路分段并发、断点续传和自动重试；更新包不再重复携带未变化的 23MB 通信组件，降低下载体积；系统与窗口图标全部使用高清透明原图；包含 Windows 原生圆角和平滑最大化改进。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.35/updates/EML-Update-0.90.35.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.34/updates/EML-Update-0.90.34.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.34/updates/EML-Update-0.90.34.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.35/updates/EML-Update-0.90.35.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.35/updates/EML-Update-0.90.35.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.35/updates/EML-Update-0.90.35.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.35/updates/EML-Update-0.90.35.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.35/updates/EML-Update-0.90.35.zip"
                      ],
-    "sha256":  "a0511eb73ecc439962cc2d739738ba3ddb9c65bc26c4c0b5d85d500de823dafa",
-    "size":  24698624,
+    "sha256":  "49d55308ba51000fb0c940f5343cd16e31fbed96254670d7886a7808267d0ca4",
+    "size":  15729373,
     "minimumVersion":  "0.80.0"
 }
