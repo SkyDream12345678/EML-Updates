@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.9",
-    "publishedAt":  "2026-12-29T13:01:50Z",
-    "notes":  "精简普通界面中的技术提示并修复文字截断；新旧版本联机进入兼容模式并显示对方版本；Fabric 服务端本体改为并发分段下载，模板安装实测由约 87 秒缩短到约 23 秒。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.9/updates/EML-Update-0.90.9.zip",
+    "version":  "0.90.10",
+    "publishedAt":  "2026-12-29T13:07:07Z",
+    "notes":  "按操作意图自动进入联机流程：创建服务器自动进行房主建网，加入服务器直接弹出加入码输入；房主首次邀请后记住网络状态，不再反复要求生成；朋友首次加入后可直接发现房主；明确加入码是 Tailscale 官方一次性授权码。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.9/updates/EML-Update-0.90.9.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.9/updates/EML-Update-0.90.9.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.9/updates/EML-Update-0.90.9.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.9/updates/EML-Update-0.90.9.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip"
                      ],
-    "sha256":  "0d61e88faf2571a99ca3dd89f11e91c654400d6ae86e15dafc7520242264bcce",
+    "sha256":  "7c8665235b3e9477c8f2c38142315ee28e3254b9747dd9d725f7f677e4bd5ec1",
     "minimumVersion":  "0.80.0"
 }
