@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.28",
-    "publishedAt":  "2026-12-29T15:15:42Z",
-    "notes":  "移除 EML 弹窗右上角重复的关闭 X；危险提示只保留左侧类型图标与底部取消/确认按钮，仍支持 Esc 关闭。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.28/updates/EML-Update-0.90.28.zip",
+    "version":  "0.90.29",
+    "publishedAt":  "2026-12-29T15:28:50Z",
+    "notes":  "标题栏改为透明自绘样式并完整纳入绿色边框；设置中新增可保存的主色调选项；模组管理页补充 Modrinth 图标匹配与本地缓存；统一页面、区域、正文、按钮与辅助说明的字体分级。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.28/updates/EML-Update-0.90.28.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.28/updates/EML-Update-0.90.28.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.28/updates/EML-Update-0.90.28.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.28/updates/EML-Update-0.90.28.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip"
                      ],
-    "sha256":  "64e6bedfc55f10613b64a6fccebf54a3eb32e10e9c3662c5bcfb8263e85d2950",
+    "sha256":  "b19080ee614e2aa2a81bcb2a2b088c99a8896784cd82c21be2e9ecd0613ffe31",
     "minimumVersion":  "0.80.0"
 }
