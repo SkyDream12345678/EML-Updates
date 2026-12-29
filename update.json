@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.15",
-    "publishedAt":  "2026-12-29T13:43:17Z",
-    "notes":  "修复加入码错误被误报为超时的问题：加入码无效、已使用或过期时立即提示；拒绝明显不完整的短加入码，避免等待 30 秒。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
+    "version":  "0.90.16",
+    "publishedAt":  "2026-12-29T13:48:25Z",
+    "notes":  "生成邀请时禁止复用上一次加入码：忽略旧剪贴板内容，旧码不能再次复制，必须重新生成新 auth key；调整房间页布局，将房间状态移到创建和加入服务器上方。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.15/updates/EML-Update-0.90.15.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip"
                      ],
-    "sha256":  "f1c0a3e0dcaa79e7ab682d5ef89ecbae09ae82b2371069e36c49a76ccaf98a26",
+    "sha256":  "89d9aeb94d6cfbd1a4fc6acf810bb1294f238d3dc16260e3874def2d9e883616",
     "minimumVersion":  "0.80.0"
 }
