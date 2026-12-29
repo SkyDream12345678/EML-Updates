@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.23",
-    "publishedAt":  "2026-12-29T14:26:57Z",
-    "notes":  "模组中心默认加载下载量最高的兼容热门模组；新增热门推荐与空搜索回退；优化房间状态卡片布局；修复自动更新在单个镜像返回旧清单时可能漏掉新版本的问题，并加强发布版本校验。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.23/updates/EML-Update-0.90.23.zip",
+    "version":  "0.90.24",
+    "publishedAt":  "2026-12-29T14:56:37Z",
+    "notes":  "模组中心新增 Modrinth 真实模组图标并自动缓存；热门推荐及搜索结果补充中文简介；改进模组卡片文字截断与图标加载体验。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.24/updates/EML-Update-0.90.24.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.23/updates/EML-Update-0.90.23.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.23/updates/EML-Update-0.90.23.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.23/updates/EML-Update-0.90.23.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.23/updates/EML-Update-0.90.23.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.24/updates/EML-Update-0.90.24.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.24/updates/EML-Update-0.90.24.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.24/updates/EML-Update-0.90.24.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.24/updates/EML-Update-0.90.24.zip"
                      ],
-    "sha256":  "88029de82938c48a966b71f4956a829d6828ab40d3342d1b83a73b07a6e6d393",
+    "sha256":  "61cf82a1e1557fd6c8545b38e66a1df280c16c4cdcb96bcee263cb29ac903c02",
     "minimumVersion":  "0.80.0"
 }
