@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.30",
-    "publishedAt":  "2026-12-29T15:35:57Z",
-    "notes":  "窗口四角按绿色边框圆角裁切并移除框外白色区域；顶栏左侧移除重复标题，统一为与侧栏一致的半透明白色；外观设置可自定义主色调；模组管理页显示 Modrinth 图标；统一字体层级并提升小字可读性。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
+    "version":  "0.90.31",
+    "publishedAt":  "2026-12-29T15:44:00Z",
+    "notes":  "侧栏品牌图标替换为高分辨率透明原图并去除白底与水印；图标放大到 60px 并上移，品牌文字改为清晰的 15px 双行排版。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip"
                      ],
-    "sha256":  "ed7538cbf9bf7c8067897ee6293b2b77fab334ade5aa9128f7f8438eb6097614",
+    "sha256":  "9475a427610f1fd521a6008d37082b6283ec37362c8e82a79e9bd6be9c1c7fd2",
     "minimumVersion":  "0.80.0"
 }
