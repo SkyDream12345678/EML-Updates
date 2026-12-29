@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.16",
-    "publishedAt":  "2026-12-29T13:48:25Z",
-    "notes":  "生成邀请时禁止复用上一次加入码：忽略旧剪贴板内容，旧码不能再次复制，必须重新生成新 auth key；调整房间页布局，将房间状态移到创建和加入服务器上方。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
+    "version":  "0.90.17",
+    "publishedAt":  "2026-12-29T13:49:42Z",
+    "notes":  "邀请按钮不再自动跳转浏览器：先显示 EML 内部说明窗口，用户明确点击打开浏览器按钮后才进入 Tailscale 授权页面，避免新手误解。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.16/updates/EML-Update-0.90.16.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.17/updates/EML-Update-0.90.17.zip"
                      ],
-    "sha256":  "89d9aeb94d6cfbd1a4fc6acf810bb1294f238d3dc16260e3874def2d9e883616",
+    "sha256":  "c1bd3f925fbf9233a8c2727abba1aa40bd1d5a6da99137d09758f85cf0793fae",
     "minimumVersion":  "0.80.0"
 }
