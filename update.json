@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.31",
-    "publishedAt":  "2026-12-29T15:44:00Z",
-    "notes":  "侧栏品牌图标替换为高分辨率透明原图并去除白底与水印；图标放大到 60px 并上移，品牌文字改为清晰的 15px 双行排版。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
+    "version":  "0.90.32",
+    "publishedAt":  "2026-12-29T15:46:23Z",
+    "notes":  "侧栏品牌图标使用高分辨率透明原图，去除白底与水印；图标放大上移，品牌文字完整双行显示；更新订阅补充 GitHub Raw 后备线路，避免镜像延迟。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.31/updates/EML-Update-0.90.31.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.32/updates/EML-Update-0.90.32.zip"
                      ],
-    "sha256":  "9475a427610f1fd521a6008d37082b6283ec37362c8e82a79e9bd6be9c1c7fd2",
+    "sha256":  "978bbdf3ffa429ca73399e2a7e0f6578e20966636a13d48e92ce194a647b9408",
     "minimumVersion":  "0.80.0"
 }
