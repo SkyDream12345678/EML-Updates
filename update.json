@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.19",
-    "publishedAt":  "2026-12-29T14:06:04Z",
-    "notes":  "邀请消息新增 EML 版本、生成时间和唯一邀请编号，便于确认是否真的重新生成；打开浏览器时清空旧码输入，旧剪贴板码仍会被拒绝。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
+    "version":  "0.90.20",
+    "publishedAt":  "2026-12-29T14:11:45Z",
+    "notes":  "新增自动创建邀请：首次配置仅含 Auth keys 权限的 Tailscale OAuth 凭据后，按钮直接向官方 API 创建全新一次性加入码，并复制服务器名、房间ID、口令和邀请码；以后不再打开浏览器或读取剪贴板。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.20/updates/EML-Update-0.90.20.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.20/updates/EML-Update-0.90.20.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.20/updates/EML-Update-0.90.20.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.20/updates/EML-Update-0.90.20.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.20/updates/EML-Update-0.90.20.zip"
                      ],
-    "sha256":  "24ab827d2bfa435a96e76eb1e7c6d721064f235b0f749cc49a232f0091b37264",
+    "sha256":  "0f6b6b98dfa29d07768e1e5b8dfa70a1b12dcb4a88975d14c486dbe33f618a1c",
     "minimumVersion":  "0.80.0"
 }
