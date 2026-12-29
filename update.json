@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.10",
-    "publishedAt":  "2026-12-29T13:07:07Z",
-    "notes":  "按操作意图自动进入联机流程：创建服务器自动进行房主建网，加入服务器直接弹出加入码输入；房主首次邀请后记住网络状态，不再反复要求生成；朋友首次加入后可直接发现房主；明确加入码是 Tailscale 官方一次性授权码。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
+    "version":  "0.90.11",
+    "publishedAt":  "2026-12-29T13:11:17Z",
+    "notes":  "房主生成加入码后自动复制整段联机邀请文字，并明确提示发给朋友；朋友可直接粘贴整段文字，EML 会自动识别官方加入码；房主页持续提示保持本机开启。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.11/updates/EML-Update-0.90.11.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.10/updates/EML-Update-0.90.10.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.11/updates/EML-Update-0.90.11.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.11/updates/EML-Update-0.90.11.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.11/updates/EML-Update-0.90.11.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.11/updates/EML-Update-0.90.11.zip"
                      ],
-    "sha256":  "7c8665235b3e9477c8f2c38142315ee28e3254b9747dd9d725f7f677e4bd5ec1",
+    "sha256":  "dd03f09afa070675f489ccb26b966bbfee3b303285a80bdb18d04dd223178469",
     "minimumVersion":  "0.80.0"
 }
