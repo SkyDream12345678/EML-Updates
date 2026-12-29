@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.12",
-    "publishedAt":  "2026-12-29T13:12:06Z",
-    "notes":  "修复明确指定新版本时的打包版本同步；房主生成加入码后自动复制完整联机邀请并提示发送；朋友直接粘贴整段邀请即可自动识别。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.12/updates/EML-Update-0.90.12.zip",
+    "version":  "0.90.13",
+    "publishedAt":  "2026-12-29T13:22:12Z",
+    "notes":  "房主再次进入自己的本地服务器时改为恢复托管，不再索要加入码；房主房间控制区新增生成并复制新邀请按钮；每次有新朋友加入时房主可直接生成官方一次性邀请并复制整段发送。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.13/updates/EML-Update-0.90.13.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.12/updates/EML-Update-0.90.12.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.12/updates/EML-Update-0.90.12.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.12/updates/EML-Update-0.90.12.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.12/updates/EML-Update-0.90.12.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.13/updates/EML-Update-0.90.13.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.13/updates/EML-Update-0.90.13.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.13/updates/EML-Update-0.90.13.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.13/updates/EML-Update-0.90.13.zip"
                      ],
-    "sha256":  "a7c58132acead4f91ffabc9a816a08df34933a5046eaa8667f969489e5f6ce8d",
+    "sha256":  "9fce02ef4de50e55872a2ca8df7e4cff6e2458c9bde6afd3e7b247869bc2f65a",
     "minimumVersion":  "0.80.0"
 }
