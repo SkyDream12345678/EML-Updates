@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.26",
-    "publishedAt":  "2026-12-29T15:12:11Z",
-    "notes":  "模组中心顶部新增“管理模组”入口；支持按当前版本查看、搜索、筛选、启用、禁用和永久删除模组；禁用文件移入单独的 mods-disabled 目录，不会随游戏加载。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.26/updates/EML-Update-0.90.26.zip",
+    "version":  "0.90.27",
+    "publishedAt":  "2026-12-29T15:14:29Z",
+    "notes":  "模组中心新增当前版本模组管理入口，可查看、搜索、筛选、启用、禁用和删除模组；主界面与全部 EML 弹窗统一加入主色绿色圆角边框。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.27/updates/EML-Update-0.90.27.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.26/updates/EML-Update-0.90.26.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.26/updates/EML-Update-0.90.26.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.26/updates/EML-Update-0.90.26.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.26/updates/EML-Update-0.90.26.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.27/updates/EML-Update-0.90.27.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.27/updates/EML-Update-0.90.27.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.27/updates/EML-Update-0.90.27.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.27/updates/EML-Update-0.90.27.zip"
                      ],
-    "sha256":  "9717edfccb1e280171630c13eaeb476d5823afcddecc65b842cbc56cbdaae354",
+    "sha256":  "5af9e60951930b99a9faf849d1c85aa51374500d3c5f3b8c5e67b73700788115",
     "minimumVersion":  "0.80.0"
 }
