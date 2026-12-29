@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.36",
-    "publishedAt":  "2026-12-29T16:46:50Z",
-    "notes":  "恢复清晰可见的主色边框；弹窗卡片与原生圆角边框完全对齐；最大化与还原改为约 230ms 逐帧平滑动画；侧栏图标使用高清源图按屏幕 DPI 实时绘制。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.36/updates/EML-Update-0.90.36.zip",
+    "version":  "0.90.37",
+    "publishedAt":  "2026-12-29T16:50:10Z",
+    "notes":  "增加 GitHub 网页 Raw 清单入口，修复 API 限流时看不到刚发布版本的问题；保留分段并发下载、断点续传、清晰边框、对齐弹窗与平滑最大化动画。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.37/updates/EML-Update-0.90.37.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.36/updates/EML-Update-0.90.36.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.36/updates/EML-Update-0.90.36.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.36/updates/EML-Update-0.90.36.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.36/updates/EML-Update-0.90.36.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.36/updates/EML-Update-0.90.36.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.37/updates/EML-Update-0.90.37.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.37/updates/EML-Update-0.90.37.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.37/updates/EML-Update-0.90.37.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.37/updates/EML-Update-0.90.37.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.37/updates/EML-Update-0.90.37.zip"
                      ],
-    "sha256":  "aba7a31bd4d8861aaddea48234b4804bb3edee6dd26f64728388e65fb3b26fe7",
-    "size":  15731354,
+    "sha256":  "3e09bf334110af578c6ddbe4ffbaf831269a72a116fd9fe743acd7bb6e99c78b",
+    "size":  15731454,
     "minimumVersion":  "0.80.0"
 }
