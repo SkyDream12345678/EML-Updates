@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.29",
-    "publishedAt":  "2026-12-29T15:28:50Z",
-    "notes":  "标题栏改为透明自绘样式并完整纳入绿色边框；设置中新增可保存的主色调选项；模组管理页补充 Modrinth 图标匹配与本地缓存；统一页面、区域、正文、按钮与辅助说明的字体分级。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
+    "version":  "0.90.30",
+    "publishedAt":  "2026-12-29T15:35:57Z",
+    "notes":  "窗口四角按绿色边框圆角裁切并移除框外白色区域；顶栏左侧移除重复标题，统一为与侧栏一致的半透明白色；外观设置可自定义主色调；模组管理页显示 Modrinth 图标；统一字体层级并提升小字可读性。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.29/updates/EML-Update-0.90.29.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.30/updates/EML-Update-0.90.30.zip"
                      ],
-    "sha256":  "b19080ee614e2aa2a81bcb2a2b088c99a8896784cd82c21be2e9ecd0613ffe31",
+    "sha256":  "ed7538cbf9bf7c8067897ee6293b2b77fab334ade5aa9128f7f8438eb6097614",
     "minimumVersion":  "0.80.0"
 }
