@@ -1,14 +1,14 @@
 {
-    "version":  "0.90.18",
-    "publishedAt":  "2026-12-29T14:02:04Z",
-    "notes":  "邀请内容现在一次包含服务器名称、房间ID、服务器口令和全新加入码；朋友粘贴整段邀请后 EML 自动填写房间与口令。继续阻止复用旧加入码，并明确提示必须生成新码。",
-    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
+    "version":  "0.90.19",
+    "publishedAt":  "2026-12-29T14:06:04Z",
+    "notes":  "邀请消息新增 EML 版本、生成时间和唯一邀请编号，便于确认是否真的重新生成；打开浏览器时清空旧码输入，旧剪贴板码仍会被拒绝。",
+    "downloadUrl":  "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
     "downloadUrls":  [
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip",
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.18/updates/EML-Update-0.90.18.zip"
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip",
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.19/updates/EML-Update-0.90.19.zip"
                      ],
-    "sha256":  "e4025ffd85e52c861d2a49613c7eb5b184fef043823a4e04a4f9987814f4b4ea",
+    "sha256":  "24ab827d2bfa435a96e76eb1e7c6d721064f235b0f749cc49a232f0091b37264",
     "minimumVersion":  "0.80.0"
 }
