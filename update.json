@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.43",
-    "publishedAt":  "2026-12-30T06:50:12Z",
-    "notes":  "进一步降低交互负担：移除外加滚轮动画，恢复单次 24px 即时滚动；点击波纹一次仅保留一个，最大 24px、200ms、约 8 帧并只重绘局部；后台存档检查延长到 15 秒且仅在状态变化时保存。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.43/updates/EML-Update-0.90.43.zip",
+    "version":  "0.90.44",
+    "publishedAt":  "2026-12-30T07:01:55Z",
+    "notes":  "彻底移除点击波纹及其玻璃层和全局监听；限制启动器 JVM 初始/最大堆内存，减少空闲回收后的首次操作抖动；隐藏房间页时暂停非必要计时器；后台存档检查降至 15 秒且仅变化时保存。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.44/updates/EML-Update-0.90.44.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.43/updates/EML-Update-0.90.43.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.43/updates/EML-Update-0.90.43.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.43/updates/EML-Update-0.90.43.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.43/updates/EML-Update-0.90.43.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.43/updates/EML-Update-0.90.43.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.44/updates/EML-Update-0.90.44.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.44/updates/EML-Update-0.90.44.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.44/updates/EML-Update-0.90.44.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.44/updates/EML-Update-0.90.44.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.44/updates/EML-Update-0.90.44.zip"
                      ],
-    "sha256":  "6abc144ded4420d93e1a3e91cd6b5160e2fa085e673fe925a95e190535617903",
-    "size":  15737730,
+    "sha256":  "99d6c69e232d503d8db26516c4efab0440ed1b1e0dab3d18d624c4a5f088a710",
+    "size":  15732545,
     "minimumVersion":  "0.80.0"
 }
