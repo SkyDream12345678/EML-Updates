@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.46",
-    "publishedAt":  "2026-12-30T16:15:09Z",
-    "notes":  "修复口令显示按钮文字截断并补充提示；邀请输入改为支持中文的多行文本框；邀请加入结构化房间 ID/口令/房主地址并增强已开服房间发现；服务器名称不再参与匹配，仅作为用户本地命名。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.46/updates/EML-Update-0.90.46.zip",
+    "version":  "0.90.47",
+    "publishedAt":  "2026-12-30T16:19:28Z",
+    "notes":  "减少界面组件与事件负担：242 个普通文字标签恢复为轻量 JLabel，不再全部附加焦点、鼠标和选择绘制逻辑；按钮悬停改用现有模型状态，不再逐个注册鼠标监听。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.46/updates/EML-Update-0.90.46.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.46/updates/EML-Update-0.90.46.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.46/updates/EML-Update-0.90.46.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.46/updates/EML-Update-0.90.46.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.46/updates/EML-Update-0.90.46.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.47/updates/EML-Update-0.90.47.zip"
                      ],
-    "sha256":  "33ec161658e423faa6d753b4531b5a7cc75e7f50950c3eeb56f0906ed131345b",
-    "size":  15734637,
+    "sha256":  "98df11c84e7aea6baf989e72c8e2c68ffe8cbc46f98a0d4386daa2b5d6e214dd",
+    "size":  15733685,
     "minimumVersion":  "0.80.0"
 }
