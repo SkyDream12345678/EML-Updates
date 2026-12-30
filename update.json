@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.40",
-    "publishedAt":  "2026-12-30T02:17:19Z",
-    "notes":  "将滚轮改为逐帧平滑滚动，标题完整移动到视口边界后才裁切；移除与平滑滚动冲突的顶部吸附；持续保留最大化后的正确布局与边框、弹窗适配。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.40/updates/EML-Update-0.90.40.zip",
+    "version":  "0.90.41",
+    "publishedAt":  "2026-12-30T06:24:58Z",
+    "notes":  "修复最大化恢复后界面未完成布局导致的顶部内容提前裁切；滚轮改为逐帧平滑移动，标题碰边后才裁切；新增主题色点击波纹动画并可在外观设置中关闭。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.41/updates/EML-Update-0.90.41.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.40/updates/EML-Update-0.90.40.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.40/updates/EML-Update-0.90.40.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.40/updates/EML-Update-0.90.40.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.40/updates/EML-Update-0.90.40.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.40/updates/EML-Update-0.90.40.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.41/updates/EML-Update-0.90.41.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.41/updates/EML-Update-0.90.41.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.41/updates/EML-Update-0.90.41.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.41/updates/EML-Update-0.90.41.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.41/updates/EML-Update-0.90.41.zip"
                      ],
-    "sha256":  "22e8b7638a7627f5debabf4c3301853ed040da9b6540243a12623c65f904fb03",
-    "size":  15732798,
+    "sha256":  "56fc70ec60908f65368a8129fd8f99507555713e2e80f14e2089fcd7d2ffcfb8",
+    "size":  15738186,
     "minimumVersion":  "0.80.0"
 }
