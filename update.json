@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.47",
-    "publishedAt":  "2026-12-30T16:19:28Z",
-    "notes":  "减少界面组件与事件负担：242 个普通文字标签恢复为轻量 JLabel，不再全部附加焦点、鼠标和选择绘制逻辑；按钮悬停改用现有模型状态，不再逐个注册鼠标监听。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
+    "version":  "0.90.48",
+    "publishedAt":  "2026-12-31T03:43:44Z",
+    "notes":  "账户管理中的 Microsoft 正版账户现在可以查看当前皮肤与已拥有的披风，支持上传 64×32/64×64 PNG、选择经典或纤细模型、恢复默认皮肤，以及穿戴或隐藏披风；登录过期时会先自动续期。同步修复 Wi-Fi/网络变化后的联机自动恢复与重连，并改进页面切换和后台任务的稳定性。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.47/updates/EML-Update-0.90.47.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.47/updates/EML-Update-0.90.47.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.48/updates/EML-Update-0.90.48.zip"
                      ],
-    "sha256":  "98df11c84e7aea6baf989e72c8e2c68ffe8cbc46f98a0d4386daa2b5d6e214dd",
-    "size":  15733685,
+    "sha256":  "6bdfabf4ff4377080dc284b58e1967c881ee86ef8d50b7df4d7079b975535fba",
+    "size":  15785435,
     "minimumVersion":  "0.80.0"
 }
