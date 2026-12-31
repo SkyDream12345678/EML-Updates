@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.48",
-    "publishedAt":  "2026-12-31T03:43:44Z",
-    "notes":  "账户管理中的 Microsoft 正版账户现在可以查看当前皮肤与已拥有的披风，支持上传 64×32/64×64 PNG、选择经典或纤细模型、恢复默认皮肤，以及穿戴或隐藏披风；登录过期时会先自动续期。同步修复 Wi-Fi/网络变化后的联机自动恢复与重连，并改进页面切换和后台任务的稳定性。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
+    "version":  "0.90.49",
+    "publishedAt":  "2026-12-31T03:50:14Z",
+    "notes":  "完善“皮肤与披风”窗口：修正右上角关闭按钮显示，将账户拥有的披风名称统一为中文。正版账户现在可以查看当前皮肤、上传 64×32/64×64 PNG、选择经典或纤细模型、恢复默认皮肤，并穿戴或隐藏披风；登录过期时会先自动续期。同步包含 Wi-Fi/网络变化后的联机自动恢复与页面稳定性改进。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.49/updates/EML-Update-0.90.49.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.48/updates/EML-Update-0.90.48.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.48/updates/EML-Update-0.90.48.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.49/updates/EML-Update-0.90.49.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.49/updates/EML-Update-0.90.49.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.49/updates/EML-Update-0.90.49.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.49/updates/EML-Update-0.90.49.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.49/updates/EML-Update-0.90.49.zip"
                      ],
-    "sha256":  "6bdfabf4ff4377080dc284b58e1967c881ee86ef8d50b7df4d7079b975535fba",
-    "size":  15785435,
+    "sha256":  "5736a9f28fb236cc02f70c52aefa312853349c9bd98cbf2900b0c086984758ed",
+    "size":  15785727,
     "minimumVersion":  "0.80.0"
 }
