@@ -1,16 +1,16 @@
 {
-    "version":  "0.90.51",
-    "publishedAt":  "2026-12-31T04:02:44Z",
-    "notes":  "新增 Microsoft 正版账户“皮肤与披风”：可查看当前皮肤、上传 64×32/64×64 PNG、选择经典或纤细模型、恢复默认皮肤，并穿戴或隐藏已拥有的披风；登录过期时先自动续期。更新检查改为多线路并行读取并统一下载通道，单条 GitHub 线路限流或国内 CDN 尚未刷新时，仍会自动选择可用线路中的最新版本。设置中的更新地址默认留空即可使用内置多线路；同时包含网络切换后的联机恢复和页面稳定性改进。",
-    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.51/updates/EML-Update-0.90.51.zip",
+    "version":  "0.90.52",
+    "publishedAt":  "2026-12-31T04:06:23Z",
+    "notes":  "新增 Microsoft 正版账户“皮肤与披风”：可查看当前皮肤、上传 64×32/64×64 PNG、选择经典或纤细模型、恢复默认皮肤，并穿戴或隐藏已拥有的披风；登录过期时先自动续期。自动更新增加 jsDelivr 不可变标签线路，并与 GitHub 和国内镜像并行检查：主清单仍在缓存旧版时，也能立即发现和获取刚发布的新版本。设置中的更新地址默认留空即可自动工作；同时包含网络切换后的联机恢复和页面稳定性改进。",
+    "downloadUrl":  "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.52/updates/EML-Update-0.90.52.zip",
     "downloadUrls":  [
-                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.51/updates/EML-Update-0.90.51.zip",
-                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.51/updates/EML-Update-0.90.51.zip",
-                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.51/updates/EML-Update-0.90.51.zip",
-                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.51/updates/EML-Update-0.90.51.zip",
-                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.51/updates/EML-Update-0.90.51.zip"
+                         "https://fastly.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.52/updates/EML-Update-0.90.52.zip",
+                         "https://testingcf.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.52/updates/EML-Update-0.90.52.zip",
+                         "https://gcore.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.52/updates/EML-Update-0.90.52.zip",
+                         "https://cdn.jsdelivr.net/gh/SkyDream12345678/EML-Updates@v0.90.52/updates/EML-Update-0.90.52.zip",
+                         "https://raw.githubusercontent.com/SkyDream12345678/EML-Updates/v0.90.52/updates/EML-Update-0.90.52.zip"
                      ],
-    "sha256":  "ee1a5660957ca6176431a8d6869af4d38e406de5a39799487cb7b2daac8f2458",
-    "size":  15786706,
+    "sha256":  "5a149b413055bbe75a04966f13237c4da01ce2fd54f863ba62b3428bd70428b0",
+    "size":  15787733,
     "minimumVersion":  "0.80.0"
 }
